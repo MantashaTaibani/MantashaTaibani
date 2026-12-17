@@ -111,3 +111,6 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 <h3 align="center">
   💜 Thanks for visiting my profile!
 </h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%"/>
+</div>
