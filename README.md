@@ -1,78 +1,126 @@
+ <h1 align="center">
+  <span style="color:#A78BFA">MANTASHA TAIBANI</span> 👋
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=1&pause=999999&color=A78BFA&center=true&vCenter=true&width=650&height=65&lines=MANTASHA+TAIBANI" />
+</h1>
 
-<div align="center">
+<h3 align="center">
+  💻 Diploma IT Student | Aspiring Software Developer | Cybersecurity Learner
+  Diploma IT Student | Aspiring Software Developer | Cybersecurity Learner
+</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:2563EB,100:8B5CF6&height=200&section=header&text=MANTASHA%20TAIBANI&fontSize=42&fontColor=FFFFFF&animation=fadeIn&desc=Diploma%20IT%20Student%20%7C%20Aspiring%20Software%20Developer%20%7C%20Cybersecurity%20Learner&descSize=14&descAlignY=70" width="100%"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+Projects+%26+Learning+New+Things;Exploring+Web+Development;Learning+Cybersecurity;Turning+Ideas+Into+Reality" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Development;Web+Development;Exploring+Cybersecurity;Always+Learning+Something+New" />
+</p>
 
-</div>
+---
 
-<div align="right">
-
-<img src="https://komarev.com/ghpvc/?username=MantashaTaibani&label=PROFILE%20VIEWS&color=8B5CF6&style=flat-square"/>
-
-</div>
-
+## 💜 About Me
 ## About Me
 
-I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytechnic, interested in software development, web technologies and cybersecurity.
+Hey! I'm **Mantasha Taibani**, an Information Technology diploma student at **Shri Bhagubhai Mafatlal Polytechnic**.
+I'm an Information Technology diploma student at **Shri Bhagubhai Mafatlal Polytechnic**, interested in software development, web technologies and cybersecurity.
 
-- Currently pursuing Diploma in Information Technology.
-- Open-source contributor at Winter of Code Social (WOCS).
+I'm passionate about technology, software development and cybersecurity. I enjoy exploring new tools, building practical projects and continuously improving my technical skills.
+
+- 💻 Interested in Software & Web Development
+- 🔐 Exploring Cybersecurity and Computer Networking
+- 🌱 Learning new technologies and development tools
+- 🚀 Building projects and gaining practical experience
+- Interested in software and web development.
 - Exploring cybersecurity and computer networking.
-- Interested in software development and web technologies.
-- Always learning and improving my skills.
+- Enjoy building practical projects.
+- Continuously learning and improving my technical skills.
 
+---
+
+## ⚡ Tech Stack & Technologies
 ## Technical Skills
 
-**Programming Languages**
+### 💻 Programming Languages
+### Programming Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+@@ -37,7 +35,7 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
-**Web Development**
+### 🌐 Web Development
+### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+@@ -46,13 +44,13 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+</p>
 
-**Database, Tools & Cybersecurity**
+### 🗄️ Database
+### Database
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
----
+### 🛠️ Tools & Platforms
+### Tools & Platforms
 
-## GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&show=reviews,prs,issues,stars"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MantashaTaibani&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+@@ -64,30 +62,30 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 
 ---
 
+## 🚀 Featured Projects
+## Featured Projects
+
+| Project | Description | Technologies |
+|:---|:---|:---|
+| **FurniFind** | Smart furnishing catalogue search and visualization system. | Java, Swing, JDBC, MySQL |
+| **Feminine Jewels** | E-commerce website for imitation jewellery with user and admin functionality. | PHP, MySQL, HTML, CSS, JS |
+| **Career Guidance Website** | Platform designed to help students explore career opportunities. | HTML, CSS, JavaScript |
+| **Feminine Jewels** | E-commerce website for imitation jewellery. | PHP, MySQL, HTML, CSS, JS |
+| **Career Guidance Website** | Platform helping students explore career opportunities. | HTML, CSS, JavaScript |
+| **React Counter App** | Interactive counter application. | React |
+| **Q-FLOW** | Hackathon concept for appointment booking and queue management. | Web Development |
+| **Security Log Analyzer** | Cybersecurity learning project focused on analysing security logs. | Python |
+| **Security Log Analyzer** | Beginner project focused on security log analysis. | Python |
+
+---
+
+## 🎯 Currently Exploring
+## Currently Exploring
+
+- 🔐 Cybersecurity Fundamentals
+- 🌐 Computer Networking
+- 🐧 Linux and Command Line
+- 💻 Software Development
+- ⚙️ Building practical applications
+- Cybersecurity Fundamentals
+- Computer Networking
+- Linux and Command Line
+- Software Development
+- Practical Application Development
+
+---
+
+## 🌐 Connect With Me
 ## Connect With Me
 
-<div align="center">
-
+<p align="center">
 <a href="https://github.com/MantashaTaibani">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+@@ -100,14 +98,6 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 
-<a href="https://www.linkedin.com/in/mantasha-taibani-82b277382/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+---
 
-<br/><br/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer"/>
+</p>
 
-*Learning continuously. Building practically. Growing consistently.*
+<p align="center">
+  <i>Learning continuously. Building practically. Growing consistently.</i>
+</p>
 
-</div>
+<h3 align="center">
+  💜 Thanks for visiting my profile!
+</h3>
