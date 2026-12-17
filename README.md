@@ -1,20 +1,25 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:2563EB,100:0D9488&height=180&section=header&text=MANTASHA%20TAIBANI&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Diploma%20IT%20Student%20%7C%20Aspiring%20Software%20Developer%20%7C%20Cybersecurity%20Learner&descSize=14&descAlignY=70" width="100%"/>
+<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=MantashaTaibani&label=PROFILE%20VIEWS&color=0D9488&style=flat-square"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:2563EB,100:8B5CF6&height=200&section=header&text=MANTASHA%20TAIBANI&fontSize=42&fontColor=FFFFFF&animation=fadeIn&desc=Diploma%20IT%20Student%20%7C%20Aspiring%20Software%20Developer%20%7C%20Cybersecurity%20Learner&descSize=14&descAlignY=70" width="100%"/>
+
+</div>
+
+<div align="right">
+
+<img src="https://komarev.com/ghpvc/?username=MantashaTaibani&label=PROFILE%20VIEWS&color=8B5CF6&style=flat-square"/>
 
 </div>
 
 ## About Me
 
-I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytechnic, passionate about software development, web technologies and cybersecurity.
+I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytechnic, interested in software development, web technologies and cybersecurity.
 
 - Currently pursuing Diploma in Information Technology.
-- Exploring cybersecurity and networking.
 - Open-source contributor at Winter of Code Social (WOCS).
-- Interested in building practical software projects.
-- Always learning and improving my development skills.
+- Exploring cybersecurity and computer networking.
+- Interested in software development and web technologies.
+- Always learning and improving my skills.
 
 ## Technical Skills
 
@@ -32,7 +37,7 @@ I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytec
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**Database and Tools**
+**Database, Tools & Cybersecurity**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -40,11 +45,13 @@ I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytec
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
+---
+
 ## GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MantashaTaibani&layout=compact&theme=tokyonight&hide_border=true"/>
 
@@ -52,21 +59,21 @@ I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytec
 
 </div>
 
+---
+
 ## Contribution Activity
 
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MantashaTaibani&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
-</div>
+### Contribution Snake
 
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/MantashaTaibani/MantashaTaibani/output/github-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/MantashaTaibani/MantashaTaibani/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
+
+---
 
 ## Connect With Me
 
@@ -80,7 +87,7 @@ I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytec
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<br/>
+<br/><br/>
 
 *Learning continuously. Building practically. Growing consistently.*
 
