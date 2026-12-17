@@ -1,103 +1,87 @@
- <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=1&pause=999999&color=A78BFA&center=true&vCenter=true&width=650&height=65&lines=MANTASHA+TAIBANI" />
-</h1>
+ <div align="center">
 
-<h3 align="center">
-  Diploma IT Student | Aspiring Software Developer | Cybersecurity Learner
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:2563EB,100:0D9488&height=180&section=header&text=MANTASHA%20TAIBANI&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Diploma%20IT%20Student%20%7C%20Aspiring%20Software%20Developer%20%7C%20Cybersecurity%20Learner&descSize=14&descAlignY=70" width="100%"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Development;Web+Development;Exploring+Cybersecurity;Always+Learning+Something+New" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=MantashaTaibani&label=PROFILE%20VIEWS&color=0D9488&style=flat-square"/>
 
----
+</div>
 
 ## About Me
 
-I'm an Information Technology diploma student at **Shri Bhagubhai Mafatlal Polytechnic**, interested in software development, web technologies and cybersecurity.
+I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytechnic, passionate about software development, web technologies and cybersecurity.
 
-- Interested in software and web development.
-- Exploring cybersecurity and computer networking.
-- Enjoy building practical projects.
-- Continuously learning and improving my technical skills.
-
----
+- Currently pursuing Diploma in Information Technology.
+- Exploring cybersecurity and networking.
+- Open-source contributor at Winter of Code Social (WOCS).
+- Interested in building practical software projects.
+- Always learning and improving my development skills.
 
 ## Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Web Development
+**Web Development**
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Database
+**Database and Tools**
 
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
-### Tools & Platforms
+## GitHub Statistics
 
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-</p>
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-## Featured Projects
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MantashaTaibani&layout=compact&theme=tokyonight&hide_border=true"/>
 
-| Project | Description | Technologies |
-|:---|:---|:---|
-| **FurniFind** | Smart furnishing catalogue search and visualization system. | Java, Swing, JDBC, MySQL |
-| **Feminine Jewels** | E-commerce website for imitation jewellery. | PHP, MySQL, HTML, CSS, JS |
-| **Career Guidance Website** | Platform helping students explore career opportunities. | HTML, CSS, JavaScript |
-| **React Counter App** | Interactive counter application. | React |
-| **Q-FLOW** | Hackathon concept for appointment booking and queue management. | Web Development |
-| **Security Log Analyzer** | Beginner project focused on security log analysis. | Python |
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=MantashaTaibani&theme=tokyonight&hide_border=true"/>
 
----
+</div>
 
-## Currently Exploring
+## Contribution Activity
 
-- Cybersecurity Fundamentals
-- Computer Networking
-- Linux and Command Line
-- Software Development
-- Practical Application Development
+<div align="center">
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MantashaTaibani&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+## Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MantashaTaibani/MantashaTaibani/output/github-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
 
 ## Connect With Me
 
-<p align="center">
+<div align="center">
+
 <a href="https://github.com/MantashaTaibani">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/mantasha-taibani-82b277382/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-</p>
 
----
+<br/>
 
-<p align="center">
-  <i>Learning continuously. Building practically. Growing consistently.</i>
-</p>
+*Learning continuously. Building practically. Growing consistently.*
+
+</div>
