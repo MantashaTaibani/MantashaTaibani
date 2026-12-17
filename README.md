@@ -51,23 +51,17 @@ I'm an Information Technology diploma student at Shri Bhagubhai Mafatlal Polytec
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&show=reviews,prs,issues,stars"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MantashaTaibani&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=MantashaTaibani&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## Contribution Activity
+## Contribution Snake
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MantashaTaibani&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-### Contribution Snake
 
 <img src="https://raw.githubusercontent.com/MantashaTaibani/MantashaTaibani/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
