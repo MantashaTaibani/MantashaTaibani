@@ -66,25 +66,17 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MantashaTaibani&layout=compact&theme=tokyonight"/>
 
 </div>
 
-<div align="center">
-
-<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MantashaTaibani&theme=tokyonight"/>
-
-</div>
-
----
-
-## 🔥 Contribution Streak
+### 🏆 Total Contributions
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=MantashaTaibani&theme=tokyonight&hide_border=false" width="70%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MantashaTaibani&theme=tokyonight" width="100%"/>
 
 </div>
 
