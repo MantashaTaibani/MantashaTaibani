@@ -62,18 +62,6 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MantashaTaibani&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MantashaTaibani&layout=compact&theme=tokyonight"/>
-
-</div>
-
----
-
 ## 🎯 Currently Exploring
 
 - 🔐 Cybersecurity Fundamentals
