@@ -1,10 +1,6 @@
-
+```html
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=180&section=header&text=MANTASHA%20TAIBANI&fontSize=38&fontColor=ffffff&animation=fadeIn" width="100%"/>
-</div>
-
-<div align="right">
-  <img src="https://komarev.com/ghpvc/?username=MantashaTaibani&label=PROFILE%20VIEWS&color=A78BFA&style=flat-square"/>
 </div>
 
 <h3 align="center">
@@ -67,16 +63,13 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 
 ---
 
-## 🚀 Featured Projects
+## 💡 What I Believe In
 
-| Project | Description | Technologies |
-|:---|:---|:---|
-| **FurniFind** | Smart furnishing catalogue search and visualization system. | Java, Swing, JDBC, MySQL |
-| **Feminine Jewels** | E-commerce website for imitation jewellery. | PHP, MySQL, HTML, CSS, JS |
-| **Career Guidance Website** | Platform helping students explore career opportunities. | HTML, CSS, JavaScript |
-| **React Counter App** | Interactive counter application. | React |
-| **Q-FLOW** | Hackathon concept for appointment booking and queue management. | Web Development |
-| **Security Log Analyzer** | Beginner project focused on security log analysis. | Python |
+- 📚 Continuous learning and self-improvement
+- 🧠 Understanding concepts rather than just memorizing them
+- 🔍 Exploring new technologies and solving problems
+- 🤝 Learning through collaboration and open-source contributions
+- 🚀 Turning knowledge into practical skills
 
 ---
 
@@ -111,6 +104,8 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 <h3 align="center">
   💜 Thanks for visiting my profile!
 </h3>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%"/>
 </div>
+```
