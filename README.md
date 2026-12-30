@@ -62,16 +62,6 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 
 ---
 
-## 💡 What I Believe In
-
-- 📚 Continuous learning and self-improvement
-- 🧠 Understanding concepts rather than just memorizing them
-- 🔍 Exploring new technologies and solving problems
-- 🤝 Learning through collaboration and open-source contributions
-- 🚀 Turning knowledge into practical skills
-
----
-
 ## 🎯 Currently Exploring
 
 - 🔐 Cybersecurity Fundamentals
@@ -88,7 +78,6 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 <a href="https://github.com/MantashaTaibani">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/mantasha-taibani-82b277382/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
