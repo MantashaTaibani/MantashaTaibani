@@ -72,24 +72,6 @@ I'm passionate about technology, software development and cybersecurity. I enjoy
 
 </div>
 
-### 🏆 Total Contributions
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MantashaTaibani&theme=tokyonight" width="100%"/>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MantashaTaibani&theme=tokyo-night&hide_border=false&area=true" width="100%"/>
-
-</div>
-
 ---
 
 ## 🎯 Currently Exploring
